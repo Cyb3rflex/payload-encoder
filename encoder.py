@@ -54,6 +54,8 @@ def main():
 
         if args.copy:
             import os
+import utils.transport
+import utils.session
             os.system(f'echo "{result}" | termux-clipboard-set') 
             print("\n✅ Copied to clipboard!")
 
